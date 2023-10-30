@@ -4,3 +4,4 @@
 * [Plan de Pruebas W1](https://github.com/dbuelvasc/video-converter-group22/files/13065840/Escenarios.y.pruebas.de.estres.APIRest.y.Batch.pdf)
 * [Documento Arquitectura V2](https://github.com/dbuelvasc/video-converter-group22/files/13200079/Arquitectura.V2.pdf)
 * [Diagrama Arquitectura V2](arquitectura-v2)
+* [Plan de Pruebas W3](https://uniandes.sharepoint.com/:b:/s/maestriaciclo04_uniandes/ERN6aXS3vS9MhkSYCWSTTrMBgzGQ0cHSIGnUa3AMjdBTZg?e=m595vf)
