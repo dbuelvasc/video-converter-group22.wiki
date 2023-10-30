@@ -4,4 +4,6 @@
 * [Plan de Pruebas W1](https://github.com/dbuelvasc/video-converter-group22/files/13065840/Escenarios.y.pruebas.de.estres.APIRest.y.Batch.pdf)
 * [Documento Arquitectura V2](https://github.com/dbuelvasc/video-converter-group22/files/13200079/Arquitectura.V2.pdf)
 * [Diagrama Arquitectura V2](arquitectura‐v2)
-* [Plan de Pruebas W3](https://github.com/dbuelvasc/video-converter-group22/files/13200130/Plan.de.Pruebas.pdf)
+* [Plan de Pruebas W3](https://github.com/dbuelva
+[Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/dbuelvasc/video-converter-group22/files/13201198/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
+
