@@ -5,5 +5,6 @@
 * [Documento Arquitectura V2](https://github.com/dbuelvasc/video-converter-group22/files/13200079/Arquitectura.V2.pdf)
 * [Diagrama Arquitectura V2](arquitectura‐v2)
 * [Plan de Pruebas W3](https://github.com/dbuelvasc/video-converter-group22/files/13201214/Plan.de.Pruebas.pdf)
+* [Escenario y pruebas de estrés API Rest y Batch](https://github.com/dbuelvasc/video-converter-group22/files/13201229/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 
 
