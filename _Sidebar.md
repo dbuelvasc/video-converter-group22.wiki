@@ -7,5 +7,7 @@
 * [Plan de Pruebas W3](https://github.com/dbuelvasc/video-converter-group22/files/13201214/Plan.de.Pruebas.pdf)
 * [Escenario y pruebas de estrés API Rest y Batch](https://github.com/dbuelvasc/video-converter-group22/files/13201229/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 * [Video sustentación W3](https://www.loom.com/share/ea462f0466e54b9b8f3c97c86060940d?sid=6254ef55-b10e-4f42-a5d9-1ebe9e3d574b)
+* [Documento Arquitectura V3](https://github.com/dbuelvasc/video-converter-group22/files/13330057/Arquitectura.V3.pdf)
+* [Diagrama Arquitectura V3](https://github.com/dbuelvasc/video-converter-group22/assets/123519429/48d61243-a12d-44a5-bdb3-e56e4da3d787)
 
 
