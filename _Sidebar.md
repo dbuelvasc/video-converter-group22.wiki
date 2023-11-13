@@ -9,5 +9,6 @@
 * [Video sustentación W3](https://www.loom.com/share/ea462f0466e54b9b8f3c97c86060940d?sid=6254ef55-b10e-4f42-a5d9-1ebe9e3d574b)
 * [Arquitectura conclusiones y consideraciones]()
 * [Diagrama Arquitectura V3](https://github.com/dbuelvasc/video-converter-group22/assets/123519429/48d61243-a12d-44a5-bdb3-e56e4da3d787)
+* [Video pruebas de cargar W5](https://www.loom.com/share/f4f832a9db944b7c915c745783ccc0e5?sid=26383c42-71c4-4d4f-bbe8-9477df6bcd50)
 
 
