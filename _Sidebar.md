@@ -11,4 +11,4 @@
 * [Diagrama Arquitectura V3](https://github.com/dbuelvasc/video-converter-group22/assets/123519429/48d61243-a12d-44a5-bdb3-e56e4da3d787)
 * [Video pruebas de cargar W5](https://www.loom.com/share/f4f832a9db944b7c915c745783ccc0e5?sid=26383c42-71c4-4d4f-bbe8-9477df6bcd50)
 * [Escenario y pruebas de estrés API Rest y Batch W5](pruebas.w5.pdf)
-
+*[Diagrama Arquitectura W6](https://github.com/dbuelvasc/video-converter-group22/files/13405415/Arquitectura.V3.pdf)
