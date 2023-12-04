@@ -13,6 +13,5 @@
 * [Escenario y pruebas de estrés API Rest y Batch W5](pruebas.w5.pdf)
 * [Diagrama Arquitectura W6](https://github.com/dbuelvasc/video-converter-group22/files/13405415/Arquitectura.V3.pdf)
 * [Video sustentación W6](https://www.loom.com/share/0113ace799d348449c53b834db3daa62?sid=17dd12df-3005-4fce-9d7c-a8057544497f)
-* [Escenario y pruebas de estrés API Rest y Batch W8](pruebas.w5.pdf)
 * [Diagrama Arquitectura W8](https://github.com/dbuelvasc/video-converter-group22/files/13541523/Arquitectura.conclusiones.y.consideraciones.pdf)
-* [Video sustentación W8](https://www.loom.com/share/bbd0e926002e42efabc70a6cbce3e19d?sid=7a7b4e5c-f816-4b85-b014-b142a0fe352c)
+* [Video pruebas y sustentación W8](https://www.loom.com/share/bbd0e926002e42efabc70a6cbce3e19d?sid=7a7b4e5c-f816-4b85-b014-b142a0fe352c)
